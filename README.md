@@ -8,7 +8,7 @@ Each lecture includes a Google Drive link with key topics mentioned.
 ## 🎓 Lecture Series
 
 1. **[Lecture 1 – Introduction to Python](https://www.youtube.com/watch?v=m6nc3Gcet6M&list=PLe-jr3hh4N_nS4teySPxlTOD9AMHMHmBq&index=1)**  
-   _Topics:_ Print Statements, Comments, Variable Names, Data Types, Operators, Conditional Statemens
+   _Topics:_ Print Statements, Comments, Variable Names, Data Types, Operators, Conditional Statements
 ---
 
 
